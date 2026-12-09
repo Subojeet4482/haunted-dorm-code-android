@@ -1,0 +1,1 @@
+window.screenOrientation="portrait",loadLib("libs/min/laya.core.min.js"),loadLib("libs/min/laya.ani.min.js"),loadLib("libs/min/laya.ui.min.js"),loadLib("js/sim-core.js?v=9"),loadLib("js/bundle.js?v=9"),loadLib("js/mp.js?v=9");
