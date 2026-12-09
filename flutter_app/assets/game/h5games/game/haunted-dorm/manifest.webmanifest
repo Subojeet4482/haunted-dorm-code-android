@@ -1,0 +1,33 @@
+{
+  "id": "/h5games/game/haunted-dorm/",
+  "name": "Haunted Dorm",
+  "short_name": "HauntedDorm",
+  "description": "Haunted Dorm mobile survival horror multiplayer game with offline play, device backup save, Hotspot LAN host, and Bluetooth mode.",
+  "start_url": "/h5games/game/haunted-dorm/",
+  "scope": "/h5games/game/haunted-dorm/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#12080a",
+  "background_color": "#12080a",
+  "categories": ["games", "action"],
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

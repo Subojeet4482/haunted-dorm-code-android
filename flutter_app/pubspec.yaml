@@ -1,0 +1,50 @@
+name: haunted_dorm_mobile
+description: Haunted Dorm mobile application with offline play, device save export/import, LAN hotspot host, and offline Bluetooth multiplayer.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.9.0
+  webview_flutter_android: ^4.1.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/game/h5games/game/haunted-dorm/
+    - assets/game/h5games/game/haunted-dorm/Angle/
+    - assets/game/h5games/game/haunted-dorm/Fragment/
+    - assets/game/h5games/game/haunted-dorm/Languages/
+    - assets/game/h5games/game/haunted-dorm/StartGameUI/
+    - assets/game/h5games/game/haunted-dorm/UI/
+    - assets/game/h5games/game/haunted-dorm/bullet/
+    - assets/game/h5games/game/haunted-dorm/commonUI/
+    - assets/game/h5games/game/haunted-dorm/data/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/Angle/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/Prefabs/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/StartGameUI/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/UIJson/Dialogs/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/bullet/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/config/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/data/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/pipei/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/res/Skeleton/mg/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/res/Skeleton/player/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/res/Skeleton/puppet/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/res/atlas/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/res/atlas/Online/
+    - assets/game/h5games/game/haunted-dorm/gameAssets/asset/res/effect/
+    - assets/game/h5games/game/haunted-dorm/js/
+    - assets/game/h5games/game/haunted-dorm/libs/min/
+    - assets/game/h5games/game/haunted-dorm/load/
+    - assets/game/h5games/game/haunted-dorm/pipei/
+    - assets/game/h5games/game/haunted-dorm/plotUI/
+    - assets/game/h5games/game/haunted-dorm/res/Skeleton/mihuan/
+    - assets/game/h5games/game/haunted-dorm/res/sound/
+    - assets/game/h5games/game/haunted-dorm/soundSet/
+    - assets/game/sdk/
